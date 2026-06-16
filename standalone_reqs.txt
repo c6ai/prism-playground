@@ -93,7 +93,7 @@ ptyprocess==0.7.0
 pure-eval==0.2.2
 pycparser==2.21
 Pygments==2.15.1
-PyJWT==2.7.0
+PyJWT==2.13.0
 pyOpenSSL==23.1.1
 pypng==0.20220715.0
 Pypubsub==4.0.3
